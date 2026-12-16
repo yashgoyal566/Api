@@ -5,13 +5,13 @@
         {
             "id":1,
             "name":"Yash Goyal",
-            "Gmail":"yash@gmail.com",
-            "contact":"3799349370"
+            "Gmail":"yash@gmail.com"
+           
         },{
              "id":2,
             "name":"Rahul Goyal",
-            "Gmail":"rahulh@gmail.com",
-            "contact":"3744349370"
+            "Gmail":"rahulh@gmail.com"
+           
         }
        
     ]
