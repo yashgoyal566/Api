@@ -1,7 +1,7 @@
 
-const fs= require("fs/promised");
+const fs= require("fs/promises");
 const path = require("path");
-const dbPath = path.join(__dirname,"..Data/db.json");
+const dbPath = path.join(__dirname, "../Data/db.json")
 
 const readData = async()=>{
   try{
@@ -23,30 +23,6 @@ const writeData=async(data)=>{
   }
 }
 
-moduel.export={readData,writeData}
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+module.exports={readData,writeData}
 
 

@@ -1,25 +1,64 @@
-
-
 {
-    "Users":[
-        {
-            "id":1,
-            "name":"Yash Goyal",
-            "Gmail":"yash@gmail.com"
-           
-        },{
-             "id":2,
-            "name":"Rahul Goyal",
-            "Gmail":"rahulh@gmail.com"
-           
-        }
-        ,{
-             "id":3,
-            "name":"Mohit ",
-            "Gmail":"mohit@gmail.com"
-           
-        }
-       
-    ]
+  "data": [
+    {
+      "id": "a9e150e2-2172-4031-bdcd-98a3c6a606db",
+      "data": {
+        "Product": "Gyser",
+        "Warranty": "2-Year",
+        "Quantity": 2,
+        "Brand": "Bajaj"
+      }
+    },
+    {
+      "id": "a2aa615a-35c2-4644-9876-c86ba48960ab",
+      "data": {
+        "State": "UP",
+        "city": "PrayagRaj",
+        "SchoolName": "OXford",
+        "message": "Hello",
+        "name": "John"
+      }
+    },
+    {
+      "id": "5e5a15a4-cd13-4d9a-bf97-14d7d9e37ea4",
+      "data": {
+        "carName": "Suzuki",
+        "color": "White",
+        "seat": "5"
+      }
+    },
+    {
+      "id": "a7709916-8652-4517-83a4-c1d35f688f66",
+      "data": {
+        "Institute_Name": "Netaji SubhashChand",
+        "Branch": "CSE, AI, IT, EE, CE"
+      }
+    },
+    {
+      "id": "a9a1b6bf-1373-4ca1-a56e-73e873752a7d",
+      "data": {
+        "School Name": "Rawat Public School",
+        "City": "Jaipur"
+      },
+      "createdAt": "2026-12-28T06:38:55.937Z",
+      "updatedAt": "2026-12-28T06:38:55.937Z"
+    },
+    {
+      "id": "d2455c68-e6fb-43e0-ad29-c9a2e0c7dec6",
+      "data": {
+        "School Name": "Rawat Public School",
+        "City": "Jaipur"
+      },
+      "createdAt": "2026-12-28T06:39:55.242Z"
+    },
+    {
+      "id": "fd7cdd28-ec33-4783-9e45-17be1525146a",
+      "data": {
+        "School Name": "Rawat Public School",
+        "City": "Jaipur"
+      },
+      "createdAt": "2026-12-28T06:40:14.851Z",
+      "updatedAt": "2026-12-28T06:40:14.851Z"
+    }
+  ]
 }
-
