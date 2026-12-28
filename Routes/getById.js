@@ -9,7 +9,7 @@ router.get("/:id",async(req,res)=>{
         if(!getIdData){
             return res.status(404).json({
                 success:false,
-                messge:"Data not Found"
+                message:"Data not Found"
             });
         }
           res.status(200).json({

@@ -73,12 +73,10 @@
     {
       "id": "e2f19b76-e1d3-4670-8cf8-a9de0aaab070",
       "data": {
-        "Product": "Air Conditioner",
-        "Brand": "Voltas",
-        "Quantity": 2
+        "Brand": "Usha"
       },
       "createdAt": "2026-12-28T07:37:22.574Z",
-      "updatedAt": "2026-12-28T07:37:22.574Z"
+      "updatedAt": "2026-12-28T08:32:48.932Z"
     }
   ]
 }
