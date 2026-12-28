@@ -8,6 +8,7 @@ const postRoute=require("./Routes/postRoute");
 const deleteRoute=require("./Routes/deleteRoute");
 const patchRoute=require("./Routes/patchRoute");
 const putRoute=require("./Routes/putRoute");
+const getById = require("./Routes/getById");
 
 app.use(cors());
 
@@ -17,6 +18,7 @@ app.use("/", postRoute);
 app.use("/", deleteRoute);
 app.use("/", patchRoute);
 app.use("/", putRoute);
+app.use("/", getById);
 
 
 

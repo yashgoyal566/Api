@@ -59,6 +59,26 @@
       },
       "createdAt": "2026-12-28T06:40:14.851Z",
       "updatedAt": "2026-12-28T06:40:14.851Z"
+    },
+    {
+      "id": "76fe8ad1-f792-49ec-b97b-4debc4cd51b8",
+      "data": {
+        "Product": "Ceiling Fan",
+        "Brand": "Usha",
+        "Quantity": 3
+      },
+      "createdAt": "2026-12-28T07:29:21.474Z",
+      "updatedAt": "2026-12-28T07:29:21.474Z"
+    },
+    {
+      "id": "e2f19b76-e1d3-4670-8cf8-a9de0aaab070",
+      "data": {
+        "Product": "Air Conditioner",
+        "Brand": "Voltas",
+        "Quantity": 2
+      },
+      "createdAt": "2026-12-28T07:37:22.574Z",
+      "updatedAt": "2026-12-28T07:37:22.574Z"
     }
   ]
 }
