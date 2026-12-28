@@ -1,12 +1,15 @@
 const express = require("express");
+const cors = require("cors");
 const app = express();
-const PORT = 3000;
+const PORT = process.env.PORT || 3000;
 
 const getRoute=require("./Routes/getRoute")
 const postRoute=require("./Routes/postRoute");
 const deleteRoute=require("./Routes/deleteRoute");
 const patchRoute=require("./Routes/patchRoute");
 const putRoute=require("./Routes/putRoute");
+
+app.use(cors());
 
 app.use(express.json({ strict: false }));
 app.use("/", getRoute);
