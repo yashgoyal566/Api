@@ -6,7 +6,7 @@ const {patchData}  = require("../Services/patchData");
 router.patch("/:id", async (req, res) => {
     try {
         const updatedData = await patchData(req.params.id, req.body);
-
+        console.log(req.params);
         if (!updatedData) {
             return res.status(404).json({
                 success: false,

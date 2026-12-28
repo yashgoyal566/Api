@@ -3,11 +3,9 @@ const patchData = async (id, payload) => {
     const db = await readData();
 
     const existData = db.data.find(item => item.id === id);
-
     if (!existData) {
         return null;
     }
-
     if (
         typeof existData.data !== "object" ||
         existData.data === null ||

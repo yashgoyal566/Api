@@ -11,8 +11,8 @@ const putRoute=require("./Routes/putRoute");
 const getById = require("./Routes/getById");
 
 app.use(cors());
-
 app.use(express.json({ strict: false }));
+
 app.use("/", getRoute);
 app.use("/", postRoute);
 app.use("/", deleteRoute);

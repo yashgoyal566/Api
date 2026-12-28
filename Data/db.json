@@ -30,9 +30,10 @@
     {
       "id": "a7709916-8652-4517-83a4-c1d35f688f66",
       "data": {
-        "Institute_Name": "Netaji SubhashChand",
-        "Branch": "CSE, AI, IT, EE, CE"
-      }
+        "State": "Rajasthan",
+        "City": "Jaipur"
+      },
+      "updatedAt": "2026-12-28T11:03:47.331Z"
     },
     {
       "id": "a9a1b6bf-1373-4ca1-a56e-73e873752a7d",
@@ -77,6 +78,14 @@
       },
       "createdAt": "2026-12-28T07:37:22.574Z",
       "updatedAt": "2026-12-28T08:32:48.932Z"
+    },
+    {
+      "id": "b5282e8d-c75f-414b-b978-cc7a5731d85c",
+      "data": {
+        "hello": "Message"
+      },
+      "createdAt": "2026-12-28T11:31:00.245Z",
+      "updatedAt": "2026-12-28T11:31:00.245Z"
     }
   ]
 }

@@ -2,7 +2,6 @@ const express = require("express");
 const { getByIdService } = require("../Services/getByIdService");
 const router= express.Router();
 
-
 router.get("/:id",async(req,res)=>{
     try{
         const getIdData = await getByIdService(req.params.id, req.body);
@@ -17,9 +16,7 @@ router.get("/:id",async(req,res)=>{
             message: "Data fetched Successfully",
             data: getIdData
         });
-
     }
-
     catch(e){
         res.status(500).json({
             success:false,
