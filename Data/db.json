@@ -10,16 +10,6 @@
       }
     },
     {
-      "id": "a2aa615a-35c2-4644-9876-c86ba48960ab",
-      "data": {
-        "State": "UP",
-        "city": "PrayagRaj",
-        "SchoolName": "OXford",
-        "message": "Hello",
-        "name": "John"
-      }
-    },
-    {
       "id": "5e5a15a4-cd13-4d9a-bf97-14d7d9e37ea4",
       "data": {
         "carName": "Suzuki",
@@ -86,6 +76,15 @@
       },
       "createdAt": "2026-12-28T11:31:00.245Z",
       "updatedAt": "2026-12-28T11:31:00.245Z"
+    },
+    {
+      "id": "fb06bd54-250e-44f3-85e2-8e280363ffba",
+      "data": {
+        "School Name": "Rawat Public School",
+        "City": "Jaipur"
+      },
+      "createdAt": "2026-12-29T06:26:52.950Z",
+      "updatedAt": "2026-12-29T06:26:52.950Z"
     }
   ]
 }

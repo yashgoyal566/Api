@@ -12,7 +12,10 @@ const getById = require("./Routes/getById");
 
 app.use(cors());
 app.use(express.json({ strict: false }));
-
+app.get("/home", (req, res) => {
+    res.send(`<h1>Hello</h1>`
+    )
+});
 app.use("/", getRoute);
 app.use("/", postRoute);
 app.use("/", deleteRoute);
@@ -22,10 +25,7 @@ app.use("/", getById);
 
 
 
-app.get("/home", (req, res) => {
-    res.send(`<h1>Hello</h1>`
-    )
-});
+
 
 app.use((req, res) => {
     res.status(404).json({
